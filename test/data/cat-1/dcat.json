@@ -1,0 +1,1134 @@
+{
+    "@graph": [
+        {
+            "@id": "http://data.europa.eu/88u/distribution/f27ddae2-b340-40ff-b3f9-555c38c19d7c",
+            "dct:description": [
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                }
+            ],
+            "dct:title": [
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                }
+            ],
+            "dct:language": {
+                "@id": "http://publications.europa.eu/resource/authority/language/NLD"
+            },
+            "dct:format": {
+                "@id": "http://publications.europa.eu/resource/authority/file-type/KML"
+            },
+            "dct:identifier": "2936bacf-87e9-4a01-8fb5-5c2ea50d3bf7",
+            "dct:issued": "2022-02-24T10:01:04.616422",
+            "dcat:accessURL": {
+                "@id": "https://opendata.arcgis.com/datasets/c9108fc23b8d4e5aadb0d6348ed74630_0.kml"
+            },
+            "dct:license": {
+                "@id": "http://creativecommons.org/licenses/by/4.0/deed.nl"
+            },
+            "@type": "dcat:Distribution"
+        },
+        {
+            "@id": "http://creativecommons.org/licenses/by/4.0/deed.nl",
+            "@type": "dct:LicenseDocument"
+        },
+        {
+            "@id": "_:92e8aa9487e751f6ffe627e988dc3240",
+            "vcard:fn": "Assen",
+            "vcard:hasEmail": {
+                "@id": "mailto:info@assen.nl"
+            },
+            "@type": "vcard:Kind"
+        },
+        {
+            "@id": "http://data.europa.eu/88u/dataset/dataset-bodem-ontgravingskaart-bovengrond-assen",
+            "dct:description": [
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Карта на почвените дегравини над земята за специфична за района политика по отношение на почвите Асен"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Talna Degravinsova karta nad tlemi za projektno politiko tal Assen"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Maaperä Degravinsin kartta hankkeen pinta-alakohtaista maaperäpolitiikkaa varten Assen"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Το έδαφος Degravins χάρτης πάνω από το έδαφος για την ειδική ανά περιοχή πολιτική για το έδαφος Assen"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Bodendegravine Karte über Boden für projektgebietsspezifische Bodenpolitik Assen"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Solo Degravins mapa acima do solo para a área específica do projeto política do solo Assen"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Mapa gleb Degravins nad ziemią dla polityki glebowej specyficznej dla danego obszaru projektu Assen"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Jordgravinkort over jorden for projektområdespecifik jordpolitik Assen"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Mappa del suolo Degravins fuori terra per la politica del suolo specifica per area del progetto Assen"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil degravins ithreach os cionn na talún le haghaidh beartas ithreach a bhaineann go sonrach le limistéar an tionscadail Assen"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Dirvožemio degravins žemėlapis virš žemės, skirtas konkrečiai projekto teritorijai taikomai dirvožemio politikai Assen"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Carte des Dégravures du sol au-dessus du sol pour la politique des sols propre au projet Assen"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Soil Degravins map above ground for project area-specific soil policy Assen"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Markgravyrkarta ovan jord för projektområdesspecifik markpolitik Assen"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Augsnes Degravins karte virs zemes projekta platībai specifiskā augsnes politikā Assen"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Talajdegravinok térképe a projekt területspecifikus talajpolitikájához"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Mulla Degravinsi maapealne kaart projektipiirkonnaspetsiifilise mullapoliitika jaoks Assen"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Pôdne Degravins mapa nad zemou pre projektovo špecifickú pôdnu politiku Assen"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tad-Degravini tal-Ħamrija ‘l fuq mill-art għall-politika dwar il-ħamrija speċifika għaż-żona tal-proġett Assen"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Harta solului Degravins deasupra solului pentru politica solului specifică zonei de proiect Assen"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Bodem Ontgravinskaart Bovengrond tbv van project Gebiedsspecifiek bodembeleid Assen"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Tlo Degravins karta iznad zemlje za projektno područje politike tla Assen"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Půda Degravins mapa nad zemí pro projekt-specifická půdní politika Assen"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Mapa de las degravinas del suelo sobre el suelo para la política de suelo específica de la zona del proyecto Assen"
+                }
+            ],
+            "dcat:distribution": [
+                {
+                    "@id": "http://data.europa.eu/88u/distribution/a0fd30f3-ebb6-4f71-b83d-2668769b6647"
+                },
+                {
+                    "@id": "http://data.europa.eu/88u/distribution/a70f0df6-41f7-464b-b70d-60ea4ad1b383"
+                },
+                {
+                    "@id": "http://data.europa.eu/88u/distribution/f27ddae2-b340-40ff-b3f9-555c38c19d7c"
+                },
+                {
+                    "@id": "http://data.europa.eu/88u/distribution/f8525223-3b74-4222-bd97-82764584999a"
+                }
+            ],
+            "dct:title": [
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων χάρτης ανασκαφών εδάφους πάνω από το έδαφος Assen"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla kaevamine kaart maapinnast Assen"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Carte d’excavation du sol au-dessus du sol Assen"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului deasupra solului Assen"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Асен"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz Zemljevid izkopavanja tal nad tlemi Assen"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do solo Assen"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map above ground Assen"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Assen"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nad zemí Assen"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Mapa wykopu gleby nad ziemią Assen"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Adatkészlet Talaj ásatási térkép föld feletti Assen"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset Maaperän kaivaminen kartta maanpinnan yläpuolella Assen"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Assen"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Conjunto de datos Mapa de excavación de suelos sobre el suelo Assen"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte über Grund Assen"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo žemėlapis virš žemės Assen"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Set di dati Mappa di scavo del suolo fuori terra Assen"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virs zemes Assen"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad tla Assen"
+                }
+            ],
+            "dcat:keyword": [
+                {
+                    "@language": "nl",
+                    "@value": "Gemeenten"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Assen"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Bodembeleid"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Bestuur"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Bodem"
+                }
+            ],
+            "dcat:contactPoint": {
+                "@id": "_:92e8aa9487e751f6ffe627e988dc3240"
+            },
+            "dct:publisher": {
+                "@id": "http://standaarden.overheid.nl/owms/terms/Assen_(gemeente)"
+            },
+            "@type": "dcat:Dataset",
+            "dct:accrualPeriodicity": {
+                "@id": "http://publications.europa.eu/resource/authority/frequency/UNKNOWN"
+            },
+            "dcat:theme": {
+                "@id": "http://standaarden.overheid.nl/owms/terms/Gemeenten"
+            },
+            "dct:language": {
+                "@id": "http://publications.europa.eu/resource/authority/language/NLD"
+            }
+        },
+        {
+            "@id": "http://data.europa.eu/88u/distribution/a0fd30f3-ebb6-4f71-b83d-2668769b6647",
+            "dct:description": [
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                }
+            ],
+            "dct:title": [
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                }
+            ],
+            "@type": "dcat:Distribution",
+            "dct:language": {
+                "@id": "http://publications.europa.eu/resource/authority/language/NLD"
+            },
+            "dct:identifier": "7e3a7a86-4145-4d07-9494-2b00c0d19543",
+            "dcat:accessURL": {
+                "@id": "https://services1.arcgis.com/p5QhXC0i0sZjprM1/arcgis/rest/services/Bodem_03_Ontgravingskaart_bovengrond_v102/FeatureServer"
+            },
+            "dct:issued": "2022-02-24T10:01:04.616390",
+            "dct:license": {
+                "@id": "http://creativecommons.org/licenses/by/4.0/deed.nl"
+            },
+            "dct:format": {
+                "@id": "http://publications.europa.eu/resource/authority/file-type/JSON"
+            }
+        },
+        {
+            "@id": "http://data.europa.eu/88u/distribution/a70f0df6-41f7-464b-b70d-60ea4ad1b383",
+            "dct:title": [
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                }
+            ],
+            "dct:issued": "2022-02-24T10:01:04.616418",
+            "dct:license": {
+                "@id": "http://creativecommons.org/licenses/by/4.0/deed.nl"
+            },
+            "dct:description": [
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                }
+            ],
+            "@type": "dcat:Distribution",
+            "dcat:accessURL": {
+                "@id": "https://opendata.arcgis.com/datasets/c9108fc23b8d4e5aadb0d6348ed74630_0.csv"
+            },
+            "dct:language": {
+                "@id": "http://publications.europa.eu/resource/authority/language/NLD"
+            },
+            "dct:format": {
+                "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+            },
+            "dct:identifier": "60408ce8-f8fb-405a-b13a-0f7cd8c8aef4"
+        },
+        {
+            "@id": "http://standaarden.overheid.nl/owms/terms/Assen_(gemeente)",
+            "@type": "foaf:Agent"
+        },
+        {
+            "@id": "http://data.europa.eu/88u/distribution/f8525223-3b74-4222-bd97-82764584999a",
+            "dct:title": [
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                }
+            ],
+            "dct:description": [
+                {
+                    "@language": "en-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map aboveground Assen Feature Service"
+                },
+                {
+                    "@language": "hr-t-nl-t0-mtec",
+                    "@value": "Skup podataka Karta iskopa tla iznad Assen usluge značajke"
+                },
+                {
+                    "@language": "cs-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map nadzemní Assen Feature Service"
+                },
+                {
+                    "@language": "es-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map overground Assen Feature Service"
+                },
+                {
+                    "@language": "bg-t-nl-t0-mtec",
+                    "@value": "Набор от данни Изкопна карта на почвата над земята Assen Feature Service"
+                },
+                {
+                    "@language": "pl-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation mapa nadziemna Assen Funkcja Usługi"
+                },
+                {
+                    "@language": "sk-t-nl-t0-mtec",
+                    "@value": "Dátový súbor Mapa výkopu pôdy nad zemou Assen Feature Service"
+                },
+                {
+                    "@language": "sl-t-nl-t0-mtec",
+                    "@value": "Podatkovni niz izkopavanje tal zemljevid nadzemna storitev Assen Feature"
+                },
+                {
+                    "@language": "el-t-nl-t0-mtec",
+                    "@value": "Σύνολο δεδομένων Εδάφους εκσκαφή χάρτης επίγεια Assen Feature Υπηρεσία"
+                },
+                {
+                    "@language": "hu-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Excavation map föld feletti Assen Feature Service"
+                },
+                {
+                    "@language": "fr-t-nl-t0-mtec",
+                    "@value": "Jeu de données Plan d’excavation du sol au-dessus du sol Assen Feature Service"
+                },
+                {
+                    "@language": "mt-t-nl-t0-mtec",
+                    "@value": "Mappa tal-Iskivjar tal-Ħamrija tas-Sett tad-Data fuq l-art Servizz ta’ Karatteristika ta’ Assen"
+                },
+                {
+                    "@language": "de-t-nl-t0-mtec",
+                    "@value": "Datensatz Boden Ausgrabungskarte oberirdische Assen Feature Service"
+                },
+                {
+                    "@language": "ro-t-nl-t0-mtec",
+                    "@value": "Set de date Harta de excavație a solului de deasupra solului Assen Feature Service"
+                },
+                {
+                    "@language": "sv-t-nl-t0-mtec",
+                    "@value": "Dataset Jordgrävning karta över marken Assen Feature Service"
+                },
+                {
+                    "@language": "lt-t-nl-t0-mtec",
+                    "@value": "Duomenų rinkinys Dirvožemio kasimo Žemėlapis antžeminis Assen funkcija tarnyba"
+                },
+                {
+                    "@language": "it-t-nl-t0-mtec",
+                    "@value": "Dataset Soil Mappa di scavo fuori terra Assen Feature Service"
+                },
+                {
+                    "@language": "nl",
+                    "@value": "Dataset Bodem Ontgravingskaart Bovengrond Assen Feature Service"
+                },
+                {
+                    "@language": "fi-t-nl-t0-mtec",
+                    "@value": "Dataset maaperän kaivaminen kartta maanpäällinen Assen ominaisuus palvelu"
+                },
+                {
+                    "@language": "lv-t-nl-t0-mtec",
+                    "@value": "Datu kopa Augsnes rakšanas karte virszemes Assen Feature Service"
+                },
+                {
+                    "@language": "da-t-nl-t0-mtec",
+                    "@value": "Datasæt Jord Udgravning kort over jorden Assen Feature Service"
+                },
+                {
+                    "@language": "ga-t-nl-t0-mtec",
+                    "@value": "Léarscáil Tochailt Ithreach sonraí os cionn na talún Gné-Seirbhís Assen"
+                },
+                {
+                    "@language": "pt-t-nl-t0-mtec",
+                    "@value": "Dataset Mapa de escavação do solo acima do plano Assen Feature Service"
+                },
+                {
+                    "@language": "et-t-nl-t0-mtec",
+                    "@value": "Andmekogumi mulla väljakaevamine kaart maa peal Assen Funktsiooni teenus"
+                }
+            ],
+            "dct:language": {
+                "@id": "http://publications.europa.eu/resource/authority/language/NLD"
+            },
+            "dct:identifier": "de061ede-342f-4b6d-ab21-913210fd4945",
+            "dct:issued": "2022-02-24T10:01:04.616425",
+            "dct:license": {
+                "@id": "http://creativecommons.org/licenses/by/4.0/deed.nl"
+            },
+            "dcat:accessURL": {
+                "@id": "https://opendata.arcgis.com/datasets/c9108fc23b8d4e5aadb0d6348ed74630_0.zip"
+            },
+            "dct:format": {
+                "@id": "http://publications.europa.eu/resource/authority/file-type/SHP"
+            },
+            "@type": "dcat:Distribution"
+        }
+    ],
+    "@context": {
+        "vcard": "http://www.w3.org/2006/vcard/ns#",
+        "dct": "http://purl.org/dc/terms/",
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+        "foaf": "http://xmlns.com/foaf/0.1/"
+    }
+}

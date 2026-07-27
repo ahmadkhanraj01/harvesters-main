@@ -1,0 +1,24 @@
+# created by virtualenv automatically
+
+# Dependencies and Builds
+bin/
+lib/
+share/
+include/
+cordis/code/target/
+cordis/soilwise_doi_old.jar
+
+# Environment Variables and Secrets
+*.env
+
+# Python and Testing
+__pycache__/
+.pytest_cache/
+utils/__pycache__/
+
+# Backups and Data (Large Files)
+soilwise_backup/
+soilwise_backup.zip
+
+# System / Configuration
+etc/
