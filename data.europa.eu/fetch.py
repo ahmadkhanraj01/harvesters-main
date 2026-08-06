@@ -56,7 +56,7 @@ def run_query(query):
         ENDPOINT,
         data={"query": query, "locale": "en"},
         headers={"Accept": "application/sparql-results+json,*/*;q=0.9", "Content-Type": "application/x-www-form-urlencoded"},
-        timeout=60
+        timeout=120
     )
     r.raise_for_status()
     return r.json()["results"]["bindings"]
@@ -87,13 +87,19 @@ WHERE {
       <http://aims.fao.org/aos/agrovoc/c_7156>
       "Soil"
       "soil"
+      "soil"@en
+      "Soil"@en
+      "soils"@en
+      "Soils"@en
     }
 
     ?URI dcat:theme | dct:subject | dcat:keyword ?soilConcept .
   }
   UNION
   {
-    ?URI dct:isPartOf <https://data.jrc.ec.europa.eu/collection/esdac> .
+    <http://data.europa.eu/88u/catalogue/jrc> dcat:dataset ?URI .
+    ?URI dcat:keyword ?kw .
+    FILTER(CONTAINS(LCASE(STR(?kw)), "soil"))
   }
 }
 """
@@ -101,6 +107,22 @@ WHERE {
   recs=[]
   qry_res = run_query(pl)
   print(f'Identified {len(qry_res)} records, fetch them individually...')
+
+  # Guard: the two UNION branches above have each independently returned
+  # ZERO matches in the past (wrong predicate / untagged-vs-tagged literal
+  # mismatch) with no error and no log output -- the harvester ran clean
+  # and just silently dropped ~270 records (the entire ESDAC/JRC soil
+  # holding). This floor is the only thing that would have caught that.
+  # Verified baseline after the discovery-query fix: ~2318 records
+  # (2051 previously). Adjust EXPECTED_MIN if the source corpus grows
+  # or shrinks for a legitimate reason.
+  EXPECTED_MIN = 2200
+  if len(qry_res) < EXPECTED_MIN:
+    raise SystemExit(
+      f"ABORT: discovery returned {len(qry_res)} records, expected >= {EXPECTED_MIN}. "
+      "A SPARQL branch may have stopped matching -- check the query in initial() "
+      "before harvesting (see data.europa.eu/HANDOVER.md for the known failure modes)."
+    )
   for r in qry_res:
      # check if uri is blanknode or already in recs, then use identifier
      uri = r.get("URI",{}).get("value")

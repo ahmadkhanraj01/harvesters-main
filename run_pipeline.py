@@ -72,6 +72,15 @@ SQL_PUBLISHABLE = """
       AND (lower(resulttype) = 'iso19139:2007' OR coalesce(turtle, '') <> '')
 """
 
+# DOI-completer progress = matches inserted + errors stamped. Counting only
+# the OPENAIRE rows misses the "all misses this pass" case, which stops the
+# drain loop early while candidates remain. This counts both outcomes, so the
+# loop only stops when a full pass produces neither.
+SQL_DOI_PROGRESS = """
+    SELECT (SELECT count(*) FROM harvest.items WHERE source = 'OPENAIRE')
+         + (SELECT count(*) FROM harvest.items WHERE coalesce(error, '') <> '')
+"""
+
 log = logging.getLogger("pipeline")
 
 
@@ -93,6 +102,16 @@ class Job:
     # Some scripts process a capped batch per run (doi-completer takes 500).
     # Repeat while rows keep appearing, up to this many passes.
     max_passes: int = 1
+    # Wall-clock budget for the WHOLE drain loop (all passes combined), in
+    # seconds. Checked between passes: once exceeded, no new pass starts. 0 or
+    # None means no limit. Distinct from `timeout`, which caps ONE pass.
+    max_seconds: int | None = None
+    # For batch jobs whose progress is not just "rows added to watch". The
+    # doi-completer both inserts matches AND stamps errors, so a pass that is
+    # all misses adds no rows but is still progress. When set, this scalar
+    # query measures progress instead of counting `watch`; the drain loop
+    # stops when it stops climbing. Overrides `watch` for the stop decision.
+    progress_sql: str | None = None
 
     @property
     def path(self) -> Path:
@@ -190,6 +209,7 @@ def build_pipeline(catalogues: dict[str, dict[str, str]]) -> list[Stage]:
                 Job("DOI-COMPLETER", "doi-completer/doi-completer.py",
                     watch="harvest.items",
                     max_passes=20,
+                    progress_sql=SQL_DOI_PROGRESS,
                     note="capped at 500 DOIs per run - repeats until drained"),
                 Job("LAND-TYPE", "impact4soil/add_land_type.py",
                     note="backfills land_type on Impact4Soil rows"),
@@ -348,10 +368,18 @@ def run_job(job: Job, db: Db, dry_run: bool) -> Result:
 
     started = time.time()
     before = db.count(job.watch) if job.watch else None
+    # Separate signal for the drain decision: progress may not equal rows added.
+    prog_before = db.scalar(job.progress_sql) if job.progress_sql else None
     total_delta = 0
+    last_watch = before
     passes = 0
 
     while passes < job.max_passes:
+        # Wall-clock budget for the whole loop: stop before starting a new pass.
+        if job.max_seconds and (time.time() - started) >= job.max_seconds:
+            log.info("  time budget reached (%ss) after %s pass(es) - stopping",
+                     job.max_seconds, passes)
+            break
         passes += 1
         if job.max_passes > 1:
             log.info("  pass %s/%s", passes, job.max_passes)
@@ -365,14 +393,29 @@ def run_job(job: Job, db: Db, dry_run: bool) -> Result:
             return Result(job.name, False, time.time() - started,
                           detail=f"exit code {proc.returncode}")
 
-        if job.watch and before is not None:
-            after = db.count(job.watch)
-            if after is None:
-                break
-            gained = after - before - total_delta
+        # Track rows added to `watch` for reporting, regardless of stop metric.
+        after = db.count(job.watch) if job.watch else None
+        if after is not None and before is not None:
             total_delta = after - before
-            if job.max_passes > 1 and gained <= 0:
-                break  # drained
+
+        # Decide whether to loop again.
+        if job.max_passes <= 1:
+            break
+        if job.progress_sql and prog_before is not None:
+            prog_after = db.scalar(job.progress_sql)
+            if prog_after is None:
+                break
+            made = prog_after - prog_before
+            log.info("  progress this pass: %+d (matched + errored)", made)
+            prog_before = prog_after
+            if made <= 0:
+                log.info("  drained - no progress this pass")
+                break
+        elif after is not None and last_watch is not None:
+            gained = after - last_watch     # rows added by THIS pass only
+            last_watch = after
+            if gained <= 0:
+                break
         else:
             break
 
@@ -550,6 +593,10 @@ def main() -> int:
                    help="lock file preventing overlapping runs")
     p.add_argument("--no-lock", action="store_true",
                    help="allow concurrent runs (not advised under a scheduler)")
+    p.add_argument("--doi-passes", type=int, metavar="N",
+                   help="override the DOI-completer pass cap (default 20)")
+    p.add_argument("--doi-minutes", type=int, metavar="M",
+                   help="stop the DOI-completer drain after about M minutes")
     args = p.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(asctime)s  %(message)s",
@@ -560,6 +607,16 @@ def main() -> int:
         catalogues = json.loads(args.catalogues.read_text())
 
     pipeline = build_pipeline(catalogues)
+
+    # Apply DOI drain overrides from the command line, if given.
+    if args.doi_passes or args.doi_minutes:
+        for stage in pipeline:
+            for job in stage.jobs:
+                if job.name == "DOI-COMPLETER":
+                    if args.doi_passes:
+                        job.max_passes = args.doi_passes
+                    if args.doi_minutes:
+                        job.max_seconds = args.doi_minutes * 60
 
     if args.list:
         print_plan(pipeline)
